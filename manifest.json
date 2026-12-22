@@ -1,0 +1,2158 @@
+[
+ {
+  "file": "book/folio-binding-v1.png",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 2703505,
+  "sha256": "b4a8fd910683e9f7b3b06a1cc9f187229aa32c14ddb590f643cb17ec476bc7bc"
+ },
+ {
+  "file": "book/folio-fore-edge-v1.png",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 2487329,
+  "sha256": "3cdaa86d4543306bff5b331d2b5d99c00b5afbeae7fbdbab4e8891f2803f5c55"
+ },
+ {
+  "file": "book/folio-vellum-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 2507649,
+  "sha256": "5947459073e32e8fa839f8a9b3911088653e2606e9e835c4e4fd9bd251f95cab"
+ },
+ {
+  "file": "book/grimoire-button-v1.png",
+  "width": 2172,
+  "height": 724,
+  "bytes": 3418863,
+  "sha256": "fca9351c00b82327dd25c06d79ec7533517009def7d5fd13295c92d62f0c62c0"
+ },
+ {
+  "file": "book/grimoire-divider-v1.png",
+  "width": 2172,
+  "height": 724,
+  "bytes": 443277,
+  "sha256": "a4b3a5b4dda0f4f766a1023d0935b5e06a5b023b7d1cf64f786d279604605bb9"
+ },
+ {
+  "file": "book/grimoire-engravings-v1.png",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 2808467,
+  "sha256": "14d1e5635cb884715f39040c32faa8eb233959e678f38e1b6e588cec41048af6"
+ },
+ {
+  "file": "book/grimoire-frame-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 997589,
+  "sha256": "0a9f1fd2aca5c1f7be6c83e27e24a4e9477defedf646bfab34001f01aa2a438e"
+ },
+ {
+  "file": "book/grimoire-medallion-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 2579860,
+  "sha256": "db2f1b8a0f96fb51fbc7dab64cdca04da1e0d791380a15917b7739410cf09e30"
+ },
+ {
+  "file": "book/grimoire-socket-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 2876846,
+  "sha256": "b605ec248279a5bf694b423e7215731a8fb33f8addd2d1706b3d02e57981fb7f"
+ },
+ {
+  "file": "book/outer-realm-backdrop-v1.png",
+  "width": 1672,
+  "height": 941,
+  "bytes": 1881892,
+  "sha256": "a1dbaef5eb3acca51ae3a1ab72e97ffd15579716684c7a69b19b877961d066ba"
+ },
+ {
+  "file": "book/talent-divider-v1.png",
+  "width": 2079,
+  "height": 756,
+  "bytes": 227369,
+  "sha256": "34e5d527c106302a4ed5aaa8affc407f469318470f50f8c37b1e5f161380ce44"
+ },
+ {
+  "file": "brand/gildra-rune-strip.svg",
+  "width": 28,
+  "height": 196,
+  "bytes": 651,
+  "sha256": "2f9d35a22e3eb2551f7f91c5c9acfa00d94c1d37474e7ab23649ee50d16c6d0c"
+ },
+ {
+  "file": "brand/gildra-seal.svg",
+  "width": 600,
+  "height": 600,
+  "bytes": 4983,
+  "sha256": "88c2d174fdb50149858d155ddfa4c0a97fe7caf04559ba49fa8a52ec6b60d80a"
+ },
+ {
+  "file": "brand/helmet-watermark.webp",
+  "width": 396,
+  "height": 512,
+  "bytes": 47346,
+  "sha256": "7b300f2a2bc6c98bd11c02a8329983b46f192c3cf20e5c1ac425b521f23d4422"
+ },
+ {
+  "file": "brand/helmet.png",
+  "width": 396,
+  "height": 512,
+  "bytes": 256888,
+  "sha256": "370c0db5f841004b6c96bdaee93410a2f2bcf51986b974c3bba2d52438d0b565"
+ },
+ {
+  "file": "brand/wowarcana-logo.png",
+  "width": 512,
+  "height": 512,
+  "bytes": 50827,
+  "sha256": "43d9342eb9d30e6369435be498fc856b1010284b32350b0498edd40d740ccf6d"
+ },
+ {
+  "file": "brand/wowarcana-logo.svg",
+  "width": 1003,
+  "height": 975,
+  "bytes": 22772,
+  "sha256": "dfdb0829b2f3143a50a708e8bf715e703324071843c5a672aa724b9b1165631a"
+ },
+ {
+  "file": "buttons/dungeons/altar-of-fangs.webp",
+  "width": 768,
+  "height": 145,
+  "bytes": 25502,
+  "sha256": "07e651119eeea74fbc3a313a9c52780a851e05366cadeeda89e508724d21806d"
+ },
+ {
+  "file": "buttons/dungeons/den-of-nalorakk.webp",
+  "width": 768,
+  "height": 125,
+  "bytes": 22434,
+  "sha256": "a7614459885cfc6fb9682dbcaeb17bb2141d7ce520c6bf6e37740604cad52fb7"
+ },
+ {
+  "file": "buttons/dungeons/kings-rest.webp",
+  "width": 768,
+  "height": 121,
+  "bytes": 20120,
+  "sha256": "8a3f04e6d214242dabf86f3dc2e3e79564a11b6f6312a6c59118a1c2bc292e50"
+ },
+ {
+  "file": "buttons/dungeons/murder-row.webp",
+  "width": 768,
+  "height": 130,
+  "bytes": 19050,
+  "sha256": "45e0beab66532987947cdc88390c7aaa6a9a9db408330e88f1a3863145b30a8c"
+ },
+ {
+  "file": "buttons/dungeons/ruby-life-pools.webp",
+  "width": 768,
+  "height": 132,
+  "bytes": 21784,
+  "sha256": "cd88d2678c1665a35ed7ace66c26767bdf98d44f7a93411e1b19d1c7a12a46d7"
+ },
+ {
+  "file": "buttons/dungeons/temple-of-sethraliss.webp",
+  "width": 768,
+  "height": 130,
+  "bytes": 20428,
+  "sha256": "fe85233e52c42d26d5e5d19caeb1eabebf1a3d7cb942b1ad2166a31699548a41"
+ },
+ {
+  "file": "buttons/dungeons/the-blinding-vale.webp",
+  "width": 768,
+  "height": 143,
+  "bytes": 27950,
+  "sha256": "c7a6b5f6cbf24744a32b84220d2f2cb23da04db95344f0ba2d4412a25d51c916"
+ },
+ {
+  "file": "buttons/dungeons/voidscar-arena.webp",
+  "width": 768,
+  "height": 140,
+  "bytes": 20752,
+  "sha256": "93e0f3567c364c2e48d245882e8e27e8045b0475e4f6885e12297460b0c58436"
+ },
+ {
+  "file": "buttons/raids/kithix-organic.webp",
+  "width": 768,
+  "height": 164,
+  "bytes": 18910,
+  "sha256": "fe3805270a321ee8e91101b1df32737ddb1b54c54969c9bed01dfe7a330d90f4"
+ },
+ {
+  "file": "buttons/raids/march-on-queldanas.webp",
+  "width": 768,
+  "height": 150,
+  "bytes": 27566,
+  "sha256": "a74dfcc9b67d795194ea43fc695e962818842ee28222c5ab42ae82ba00d91360"
+ },
+ {
+  "file": "buttons/raids/sporefall.webp",
+  "width": 768,
+  "height": 138,
+  "bytes": 40562,
+  "sha256": "2c1eea88f4dee0ce7f5668014f1bf65bf3d9ee7ce8a203a2939a2fcbe93a3d4a"
+ },
+ {
+  "file": "buttons/raids/the-dreamrift.webp",
+  "width": 768,
+  "height": 150,
+  "bytes": 36664,
+  "sha256": "2d836bd16c22ef5522bf769d6a0b1c8ad28824f3a748d03d186d20c3c1974213"
+ },
+ {
+  "file": "buttons/raids/the-unbinding-of-kithix.webp",
+  "width": 768,
+  "height": 137,
+  "bytes": 13602,
+  "sha256": "0d7a129b74ff95fa88750ac3db059bfad395ae5248613e684c62c3cc80fde726"
+ },
+ {
+  "file": "buttons/raids/the-voidspire.webp",
+  "width": 768,
+  "height": 163,
+  "bytes": 25742,
+  "sha256": "32f227904445bf5299a1804daf67c6fa13d372537f409d80861652a2fd8812e7"
+ },
+ {
+  "file": "buttons/raids/venomous-abyss.webp",
+  "width": 768,
+  "height": 133,
+  "bytes": 25892,
+  "sha256": "dfc0bd9f6fccb939ec5afed65d84fe9949ab726323d5920a14642aa9920ed942"
+ },
+ {
+  "file": "buttons/sections/auction.webp",
+  "width": 768,
+  "height": 118,
+  "bytes": 14724,
+  "sha256": "78cae01975ae2dbd4319dbbe882587d7ce10fd2e999d761a118a1fb85a7f527c"
+ },
+ {
+  "file": "buttons/sections/characters.webp",
+  "width": 768,
+  "height": 113,
+  "bytes": 14070,
+  "sha256": "aaa0851da64e212c30bbac2d657ff0508dfecf0c77f272ecff937ebfe267d7dd"
+ },
+ {
+  "file": "buttons/sections/forever.webp",
+  "width": 768,
+  "height": 116,
+  "bytes": 14152,
+  "sha256": "6551417de83297cd69b4374163f805c586ef0def9ded61a12afa2c98b4b8bc62"
+ },
+ {
+  "file": "buttons/sections/library.webp",
+  "width": 768,
+  "height": 121,
+  "bytes": 14888,
+  "sha256": "49175d080648e0cb61487cc9f94231cbae9c87d4130417226f46e9f06b8c35d3"
+ },
+ {
+  "file": "buttons/sections/talents.webp",
+  "width": 768,
+  "height": 133,
+  "bytes": 13410,
+  "sha256": "987d219d5e6f434ff49826ab3874283ddba2a99ac4127d25697329473ffdfd50"
+ },
+ {
+  "file": "buttons/sections/tier-lists.webp",
+  "width": 768,
+  "height": 115,
+  "bytes": 11486,
+  "sha256": "a32cf6dce7c22e50422e048a6e514046c41617bfd98188b44276bfa5903a6792"
+ },
+ {
+  "file": "characters/icons/combat.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 10960,
+  "sha256": "3f0fbe85b065191b8c9e065ddad9bbfcc8950784ff5ca4f2ddd994745d72cddd"
+ },
+ {
+  "file": "characters/icons/equipment.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8160,
+  "sha256": "b766e34b8a15cca786bed674f94d81aff16db9ddda33d0392bcc356eb937a3ed"
+ },
+ {
+  "file": "characters/icons/lock.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 10870,
+  "sha256": "7faacd7a519a73b6b583b2f7ee57a065982f46444d53270f212aeab721e3835e"
+ },
+ {
+  "file": "characters/icons/talents.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 11528,
+  "sha256": "fdfe2a0afd8b82e56a5a3f61981e646d4d5acf7647b757030fdcfa8e832d9623"
+ },
+ {
+  "file": "characters/login/button-ornate.webp",
+  "width": 960,
+  "height": 332,
+  "bytes": 75222,
+  "sha256": "10f9fe89aea5d46109d265c2b2b1d2a6770ca98a26d03aadada25f16c0403c96"
+ },
+ {
+  "file": "characters/login/button.webp",
+  "width": 768,
+  "height": 146,
+  "bytes": 25028,
+  "sha256": "e8b0b3d1a3d1611d6881dade139d6c43692a17dbcd757a2dcba8b1215f3dd813"
+ },
+ {
+  "file": "characters/login/crest.webp",
+  "width": 384,
+  "height": 128,
+  "bytes": 13538,
+  "sha256": "0e7c6e6be8417282dad902cc6284ff604a46e5e631ac0b99386937e65852ba9f"
+ },
+ {
+  "file": "characters/login/panel-ornate.webp",
+  "width": 640,
+  "height": 846,
+  "bytes": 95976,
+  "sha256": "f287d51fc0e3894cd63f829c7186c66434f7af7256981b0f3e5ec7ab6082fdb9"
+ },
+ {
+  "file": "characters/login/panel.webp",
+  "width": 768,
+  "height": 1018,
+  "bytes": 82506,
+  "sha256": "4be459e0c7288e92f6ac2769b2b9e57365450429f08e180bc188f6ed8cc3db5e"
+ },
+ {
+  "file": "characters/roster/card-ornate.webp",
+  "width": 960,
+  "height": 509,
+  "bytes": 95630,
+  "sha256": "f680bae121d17f217280cec11d8c9198324c8574ec97b9df1276473a9a0dacd7"
+ },
+ {
+  "file": "characters/roster/card.webp",
+  "width": 960,
+  "height": 403,
+  "bytes": 26526,
+  "sha256": "c2f56cc4548db6d36e6ac060d45b8861264420536fbe33302fb5bff6a88d28da"
+ },
+ {
+  "file": "characters/roster/heraldry.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 19574,
+  "sha256": "33f5ee45480ffdc27c337f7f29df45f713c840e20e54ea5ce69434f1b7ff98e4"
+ },
+ {
+  "file": "characters/roster/portrait-ring.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 8474,
+  "sha256": "2d86780a3463003518166317c07880c239a4b0c36fdd346dc61cd4fe13f777c7"
+ },
+ {
+  "file": "characters/unlocks/combat.webp",
+  "width": 768,
+  "height": 960,
+  "bytes": 47280,
+  "sha256": "2b9dc8d3f85ef9b7f9c595dab3f81516fb372ba334629f20e9ac5ca2e97bbf2c"
+ },
+ {
+  "file": "characters/unlocks/equipment.webp",
+  "width": 768,
+  "height": 960,
+  "bytes": 41206,
+  "sha256": "f398ae34ab053037f3aaf5c406bbdb9ad01390af8b239c203a5a3edd1d559608"
+ },
+ {
+  "file": "characters/unlocks/talents.webp",
+  "width": 768,
+  "height": 960,
+  "bytes": 37488,
+  "sha256": "d6fb9abbc23ea30f94216274a64e46be569c4d3690d3cde25587f52890b6bdaf"
+ },
+ {
+  "file": "crests/forever/alcaz-prison.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 10956,
+  "sha256": "50938e3c1d00ac2b41ea6f49f355c3c55c121f829c51326105f5faf63fc1cb2a"
+ },
+ {
+  "file": "crests/forever/blackfathom-deeps.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 17152,
+  "sha256": "369f3f658fa1a8c13bcba72c7b83545fb319be7a478a8289f91d33284de15903"
+ },
+ {
+  "file": "crests/forever/blackmaw-hold.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13292,
+  "sha256": "4df7b09067e5b157f61f01a8b812b675c3e4df89fcd5b159534120fdd55714d4"
+ },
+ {
+  "file": "crests/forever/blackrock-depths.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 9210,
+  "sha256": "a505e04de3032e05ecd653009762311b6db0a7ba3119d58ed5a5b204228868ec"
+ },
+ {
+  "file": "crests/forever/blackrock-spire.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 11590,
+  "sha256": "5197348a39d3c0a29283a6822d15782dbed791057b30c30e77e40385f0914df3"
+ },
+ {
+  "file": "crests/forever/city-of-dalaran.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 18296,
+  "sha256": "474739a23244980585a062d345b4ce23a7dd67e18c96679c51c593538c9f702e"
+ },
+ {
+  "file": "crests/forever/dire-maul.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 15534,
+  "sha256": "b274cabd8073cbb5a8e4553f39ed1df19628cf0451ec5aa251f2a26eb0fa8417"
+ },
+ {
+  "file": "crests/forever/excavation-site.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13916,
+  "sha256": "fdf9843c906402c21136b06ee293997e32a03d4fef28f3cf8fa4a45e067eb08d"
+ },
+ {
+  "file": "crests/forever/gnomeregan.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13710,
+  "sha256": "20dea7540cc1d5b52c2555a1c5156949c035dae9f831d3ff442a111ff4edc3bb"
+ },
+ {
+  "file": "crests/forever/hall-of-thanes.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12514,
+  "sha256": "98cd8b537c6c6f47eeff47a529a303947fc9f5e444bf9f0e0ae7437e9a4710af"
+ },
+ {
+  "file": "crests/forever/kroldok-stronghold.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13796,
+  "sha256": "51c11aa3377a341cbbea402d579a32174c5255c35c3ea99fa4aaff623483c1ef"
+ },
+ {
+  "file": "crests/forever/maraudon.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14102,
+  "sha256": "306eeca010869f49c67d4e82f853e90621002f9e2d6bdfcf421b6217724f9b58"
+ },
+ {
+  "file": "crests/forever/ragefire-chasm.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12254,
+  "sha256": "c1e6f59d595bed4161e57026a726b93aade329187556d9eba959e514d0c1e6c5"
+ },
+ {
+  "file": "crests/forever/razorfen-downs.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 16256,
+  "sha256": "d4070ed8f28a00d9103281680ac304b4f203162480e4cf609526691883049d67"
+ },
+ {
+  "file": "crests/forever/razorfen-kraul.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13972,
+  "sha256": "4c006a7e893c36c4bfa5e3ef5df7912202d5ae95a519b8a1527780d915db4270"
+ },
+ {
+  "file": "crests/forever/ruins-of-lordaeron.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12724,
+  "sha256": "980856333386fed8c75f9d24568ac999ed4bec38f366ec1825806c38beda6ee0"
+ },
+ {
+  "file": "crests/forever/scarlet-monastery.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14220,
+  "sha256": "203e4cf286b954c8d47da9bab303977cfe5777e8f896826595a740410282523d"
+ },
+ {
+  "file": "crests/forever/scholomance.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14350,
+  "sha256": "e89a428c7fb99985079af273d3f46c01f46dfbb91892086edf083e6a06df7e90"
+ },
+ {
+  "file": "crests/forever/shadowfang-keep.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14904,
+  "sha256": "7b5242f361792e69d0f6dc832adfd0bd1211d2ea92dc39ce76fc74a5236b5629"
+ },
+ {
+  "file": "crests/forever/shapers-terrace.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 15396,
+  "sha256": "2acd8644f5401c7d561244ed263653d02405d52084ccf3a999506964f32411df"
+ },
+ {
+  "file": "crests/forever/stratholme.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 15558,
+  "sha256": "14ba5e0b5976c19a68fddc72ed8a313ffaae5f644959533b4a880c40b291626b"
+ },
+ {
+  "file": "crests/forever/sunken-temple.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12608,
+  "sha256": "6c52a3f61c1e57d0f98714b03c74675d3f739cef3b4dd4438a3f147953921f6c"
+ },
+ {
+  "file": "crests/forever/the-deadmines.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13834,
+  "sha256": "1b4e266ca10b6b57c8123408788e699bde9da90ef71704af8b37104700ffa85c"
+ },
+ {
+  "file": "crests/forever/the-drowned-city.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 13392,
+  "sha256": "2765417c6534d465d494877ec2f449aa4f0ca2c4391e47b2f0e6b311b6c49e24"
+ },
+ {
+  "file": "crests/forever/the-stockade.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 16234,
+  "sha256": "71ab4f7e6c78a4f1c858d70d69cc2a94b434356cd8c8f83550e3ebc49acf8f41"
+ },
+ {
+  "file": "crests/forever/uldaman.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 15156,
+  "sha256": "2130c23887033c42bc785400210bc02f6bf54bb2050a30501a237c5267379610"
+ },
+ {
+  "file": "crests/forever/wailing-caverns.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 15178,
+  "sha256": "9fe1a30f8c52f04ab8bef32540858f78dc5e474baf80789827caecd4b342e62f"
+ },
+ {
+  "file": "crests/forever/zul-farrak.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 19378,
+  "sha256": "c151ae3756b19790fba1326c8273ddccda7dc2a9f175f1d2770a7a7fea58217a"
+ },
+ {
+  "file": "frames/abilities/altar-of-fangs.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 22576,
+  "sha256": "b5af86c6820d3ad83cfd426c6b599d1701c8695ba44df8450fc09d1a828a1003"
+ },
+ {
+  "file": "frames/abilities/den-of-nalorakk.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 21892,
+  "sha256": "4cd720319955232c6b0b9495d34921996d00818f5040984163336c1dc627bbfa"
+ },
+ {
+  "file": "frames/abilities/kings-rest.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 20728,
+  "sha256": "751557ba8559ff2cbbc9a2eaf910c706f2802852499e42aab11082f4c397aa78"
+ },
+ {
+  "file": "frames/abilities/murder-row.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 23238,
+  "sha256": "84acfadc10576a4abf510552c75b53ec04db3e647f3d38fff6ba305b3813e526"
+ },
+ {
+  "file": "frames/abilities/ruby-life-pools.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 22044,
+  "sha256": "29117a97dfb4c2166ed691dc79b85f628fc29f8aa3b41b4d37c080ae7efc08f3"
+ },
+ {
+  "file": "frames/abilities/temple-of-sethraliss.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 22830,
+  "sha256": "6d27f9243508c72b0b26a0f7ee9183fbe24bcad7e99f03c610c3245b9f23eb7b"
+ },
+ {
+  "file": "frames/abilities/the-blinding-vale.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 19372,
+  "sha256": "87cb42b361501d75184bd09980cec427786ea43a6adbfa25afecc85f7f8b7780"
+ },
+ {
+  "file": "frames/abilities/voidscar-arena.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 16680,
+  "sha256": "6f6f22d478b3ce6d8ac020976dd699867d68796e0c9028e62b3345312d5434a6"
+ },
+ {
+  "file": "frames/dungeons/altar-of-fangs.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 135374,
+  "sha256": "325b349ab85efe3631d868b6ac0b08cd6e40ac2d4a0a7f197ce7549ee07b004e"
+ },
+ {
+  "file": "frames/dungeons/den-of-nalorakk.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 122996,
+  "sha256": "92be88f12f6b7220da600c9201af20fc5f25e1a78f007c4e57fc9e19df3c27c4"
+ },
+ {
+  "file": "frames/dungeons/kings-rest.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 115260,
+  "sha256": "9144dbeec61fc99115ac2e33e53a3098382d838f94dee9e67f85ff5b39229c72"
+ },
+ {
+  "file": "frames/dungeons/murder-row.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 112228,
+  "sha256": "9f2f50f28a726812d9575face0668c38fb11658777ce31085b9f417f3b43bdf7"
+ },
+ {
+  "file": "frames/dungeons/ruby-sanctuary.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 109202,
+  "sha256": "5680205f1ad0413d096344c8b2410530745b8976afaaf5e4020e19fed4fbcba8"
+ },
+ {
+  "file": "frames/dungeons/temple-of-sethraliss.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 113046,
+  "sha256": "70c3cf27099439ac615b354f8461d7dcd5f9105dbc946a8ea18c31477e5a756c"
+ },
+ {
+  "file": "frames/dungeons/the-blinding-vale.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 129970,
+  "sha256": "ee2750b6ad5167b1d634a615b2f733bae2523d6d9288d735cadc3c0debe31179"
+ },
+ {
+  "file": "frames/dungeons/voidscar-arena.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 103154,
+  "sha256": "2012ebd3d9025d63fef237e0e7c17df1c20c03f2d9b455206035ed8339a3cdb4"
+ },
+ {
+  "file": "frames/forever-maps/alcaz-prison.webp",
+  "width": 774,
+  "height": 520,
+  "bytes": 85640,
+  "sha256": "3b2a351e0fba710cf8dac703f4743759a8e6b8eacf885cac481b7b2552cc7039"
+ },
+ {
+  "file": "frames/forever-maps/blackfathom-deeps.webp",
+  "width": 762,
+  "height": 528,
+  "bytes": 82432,
+  "sha256": "865fa9d0591fd069a369a3cfb60bae96cf117d573d50ff72ab6d204eb930909f"
+ },
+ {
+  "file": "frames/forever-maps/blackmaw-hold.webp",
+  "width": 762,
+  "height": 520,
+  "bytes": 87556,
+  "sha256": "a037db8e83429a4c5a7bda736b7fa5970bca037e805d065ce5ec0032c25989fb"
+ },
+ {
+  "file": "frames/forever-maps/blackrock-depths.webp",
+  "width": 758,
+  "height": 512,
+  "bytes": 62496,
+  "sha256": "32bb0a3926dcb04870971ff010f3068b486a947ecbf450b302c2d67e6d33c591"
+ },
+ {
+  "file": "frames/forever-maps/blackrock-spire.webp",
+  "width": 778,
+  "height": 510,
+  "bytes": 69398,
+  "sha256": "f507beb5823db17871b37389edb6f95590f8d616580ae07c93c0a3551310f00f"
+ },
+ {
+  "file": "frames/forever-maps/city-of-dalaran.webp",
+  "width": 768,
+  "height": 522,
+  "bytes": 81182,
+  "sha256": "d19cb10c7a744890816fdc1f66b1f7028f354ebfd581d4ba90e7c4644d5e60fb"
+ },
+ {
+  "file": "frames/forever-maps/dire-maul.webp",
+  "width": 766,
+  "height": 506,
+  "bytes": 67496,
+  "sha256": "81d6c5fc38329123f4be6de77ead77c4eac134e31a164cd2fa238356a1307dcf"
+ },
+ {
+  "file": "frames/forever-maps/excavation-site.webp",
+  "width": 768,
+  "height": 502,
+  "bytes": 77048,
+  "sha256": "172c146a32c0f5f91ce23583cbc9b5f301da5a0bdc11c7a0d4cac0ad5556e58c"
+ },
+ {
+  "file": "frames/forever-maps/gnomeregan.webp",
+  "width": 770,
+  "height": 516,
+  "bytes": 72238,
+  "sha256": "28c55cde76602e8b8fb3de680ae5b2004ea90b7cc8c53d607c80af64375f743e"
+ },
+ {
+  "file": "frames/forever-maps/hall-of-thanes.webp",
+  "width": 768,
+  "height": 502,
+  "bytes": 75436,
+  "sha256": "a79ff51ae04b383f58ee9fde3f590e14e9810e757def44500e4ba59522fdd9a4"
+ },
+ {
+  "file": "frames/forever-maps/kroldok-stronghold.webp",
+  "width": 762,
+  "height": 504,
+  "bytes": 83932,
+  "sha256": "7407d201b28dbebe2a8553d9e5ba726bcfcb471feac4ea0cbd255aa08e53eb59"
+ },
+ {
+  "file": "frames/forever-maps/maraudon.webp",
+  "width": 770,
+  "height": 508,
+  "bytes": 64192,
+  "sha256": "bff290b5977e1e189b5cec61e0161f01c00185edb109a99afd75fc328b67cff4"
+ },
+ {
+  "file": "frames/forever-maps/ragefire-chasm.webp",
+  "width": 758,
+  "height": 512,
+  "bytes": 72388,
+  "sha256": "91bc4d84769aff2f5e64ca14f60fae99ee23233b06ecbc2a25ea6c699c015597"
+ },
+ {
+  "file": "frames/forever-maps/razorfen-downs.webp",
+  "width": 774,
+  "height": 502,
+  "bytes": 78692,
+  "sha256": "ba7bd415fcca5eb9d94268028c8c124e23393e691ee6f9ace4b8f6a54006c3d0"
+ },
+ {
+  "file": "frames/forever-maps/razorfen-kraul.webp",
+  "width": 762,
+  "height": 496,
+  "bytes": 77848,
+  "sha256": "b06a91be03e2407457b0f1d093b5bb03dfaf55ffe7b948d5e1fa834ad74986ec"
+ },
+ {
+  "file": "frames/forever-maps/ruins-of-lordaeron.webp",
+  "width": 768,
+  "height": 522,
+  "bytes": 80874,
+  "sha256": "bde59aa28661a238c64f70112b1088809f98e53b65b053ec31dc6fa8e47c38e6"
+ },
+ {
+  "file": "frames/forever-maps/scarlet-monastery.webp",
+  "width": 764,
+  "height": 522,
+  "bytes": 77934,
+  "sha256": "bfde6cf0971ae7554d63959324cce780f4ae073fd6a97c846c8d9289505f4756"
+ },
+ {
+  "file": "frames/forever-maps/scholomance.webp",
+  "width": 770,
+  "height": 510,
+  "bytes": 66432,
+  "sha256": "a5ad34c0dc5b16fafa3e0d37f000b08a052d71a3bd603082bcb2daca3db8d1e7"
+ },
+ {
+  "file": "frames/forever-maps/shadowfang-keep.webp",
+  "width": 766,
+  "height": 508,
+  "bytes": 66010,
+  "sha256": "d9f67f300cb4cae1195b0a063f356332e5fa00f807e977852d1a4afc727d8f87"
+ },
+ {
+  "file": "frames/forever-maps/shapers-terrace.webp",
+  "width": 766,
+  "height": 518,
+  "bytes": 69402,
+  "sha256": "3d1db96ad5c0a02f5e51fac179a65805caf2b8ca2df2feb88de8b4118e63842e"
+ },
+ {
+  "file": "frames/forever-maps/stratholme.webp",
+  "width": 766,
+  "height": 516,
+  "bytes": 68740,
+  "sha256": "ee34c7fe23768c27e480301551bb0bdb907d1b6a7f3e4c00819d10748fd7871b"
+ },
+ {
+  "file": "frames/forever-maps/sunken-temple.webp",
+  "width": 772,
+  "height": 508,
+  "bytes": 83216,
+  "sha256": "80dbd0bc1f6555a7e2abc770a239af7a457cf44664e99c1d005e254e5768e92e"
+ },
+ {
+  "file": "frames/forever-maps/the-deadmines.webp",
+  "width": 778,
+  "height": 514,
+  "bytes": 81010,
+  "sha256": "41cba5b55d2cb7f21a578ec607d25be117ff67183a2e7fab9aa1af7fca216b15"
+ },
+ {
+  "file": "frames/forever-maps/the-drowned-city.webp",
+  "width": 774,
+  "height": 504,
+  "bytes": 101888,
+  "sha256": "00c5121accf3c95a51b1b44ff2a9fe0d24e450ee8a1bd97a1ba9ffc4a9611701"
+ },
+ {
+  "file": "frames/forever-maps/the-stockade.webp",
+  "width": 770,
+  "height": 514,
+  "bytes": 81476,
+  "sha256": "3e42a5c527d699f5a91db18c9bda081dc1dcdecdbf7a09030d7931fcae908257"
+ },
+ {
+  "file": "frames/forever-maps/uldaman.webp",
+  "width": 772,
+  "height": 516,
+  "bytes": 77110,
+  "sha256": "61b6fb9b34ea4f7f7d98954a54ec32388a30a29a5acc095f9f6f6784bbf920ac"
+ },
+ {
+  "file": "frames/forever-maps/wailing-caverns.webp",
+  "width": 774,
+  "height": 522,
+  "bytes": 89952,
+  "sha256": "f100775560ba781bf8558b18b40921b295334655776c492ef308982a8ff1ceeb"
+ },
+ {
+  "file": "frames/forever-maps/zul-farrak.webp",
+  "width": 764,
+  "height": 502,
+  "bytes": 83808,
+  "sha256": "056f0bb713ca8e30eb5d843a87a659fd18abb52ebaa01a3f67a2d741291019c7"
+ },
+ {
+  "file": "frames/forever/alcaz-prison.webp",
+  "width": 772,
+  "height": 504,
+  "bytes": 147896,
+  "sha256": "493f6e5ded68f56a73cb9322a2f1497c026c1ebbba68a62e01b9004cd45f3b4c"
+ },
+ {
+  "file": "frames/forever/blackfathom-deeps.webp",
+  "width": 770,
+  "height": 508,
+  "bytes": 109558,
+  "sha256": "10a98b97a4898304da80ff2987b72bdf9d3573190ad9c8e16889e28a49d8232e"
+ },
+ {
+  "file": "frames/forever/blackmaw-hold.webp",
+  "width": 764,
+  "height": 518,
+  "bytes": 153038,
+  "sha256": "129d97f5940c83b7d2d150c8807fe25b1a046d6ed10fe6d68348e58b9f243430"
+ },
+ {
+  "file": "frames/forever/blackrock-depths.webp",
+  "width": 762,
+  "height": 516,
+  "bytes": 83728,
+  "sha256": "37fcbad6f76d6b1ac4ebf85b4f5e8d02f9b7336d6b47ab867e2391a51829bea8"
+ },
+ {
+  "file": "frames/forever/blackrock-spire.webp",
+  "width": 774,
+  "height": 510,
+  "bytes": 92482,
+  "sha256": "a685537b9e869541614df7c52758c8c843829d810990776b61b28e7dc85690b3"
+ },
+ {
+  "file": "frames/forever/city-of-dalaran.webp",
+  "width": 772,
+  "height": 522,
+  "bytes": 103488,
+  "sha256": "4e8b2aac9a608118de34225144cce38714594456342161eba3b6283978b18f52"
+ },
+ {
+  "file": "frames/forever/dire-maul.webp",
+  "width": 768,
+  "height": 502,
+  "bytes": 119582,
+  "sha256": "fed9f0833ad8fba5dd2ae3c067025d3d05914eacf048c37cc9ff2d21a0bb47a1"
+ },
+ {
+  "file": "frames/forever/excavation-site.webp",
+  "width": 772,
+  "height": 502,
+  "bytes": 102056,
+  "sha256": "c0e7778deea010ae2087d4262c7038d1add8fcb6f2c0e3aa9600b9bc1d53acf4"
+ },
+ {
+  "file": "frames/forever/gnomeregan.webp",
+  "width": 768,
+  "height": 502,
+  "bytes": 113864,
+  "sha256": "2cf1c1bbba6b9232f2eac9f2bfce7a4171f3dfff43568a8f3e1365395db5ad61"
+ },
+ {
+  "file": "frames/forever/hall-of-thanes.webp",
+  "width": 764,
+  "height": 510,
+  "bytes": 90022,
+  "sha256": "b9f5e236c46ed14c5fb10f2b4ce8a68e6df3cb3467fa887e1a709981cd78619a"
+ },
+ {
+  "file": "frames/forever/kroldok-stronghold.webp",
+  "width": 772,
+  "height": 520,
+  "bytes": 154136,
+  "sha256": "e7e168bc9753e0f8623f946602c2c01ddfd1099d21ecc22dd8f50b8fcd28e958"
+ },
+ {
+  "file": "frames/forever/maraudon.webp",
+  "width": 768,
+  "height": 522,
+  "bytes": 122498,
+  "sha256": "166ccd6299959d62dbb6579546b7fed8bbfdb0d3031424c2b47132d589c8a4fc"
+ },
+ {
+  "file": "frames/forever/ragefire-chasm.webp",
+  "width": 762,
+  "height": 508,
+  "bytes": 84578,
+  "sha256": "429837d71f989db932ba1d44ba6ed4f469e212c2da2968d10aec50429986feb1"
+ },
+ {
+  "file": "frames/forever/razorfen-downs.webp",
+  "width": 768,
+  "height": 522,
+  "bytes": 126000,
+  "sha256": "31c70ecf10852e3a0b3ba98c5af3e55bacac944ee1ede21122c6797cdf6ea447"
+ },
+ {
+  "file": "frames/forever/razorfen-kraul.webp",
+  "width": 763,
+  "height": 510,
+  "bytes": 98588,
+  "sha256": "9fa6c63f7053da1756466189747ba362bd69feee6f49d06eea96ec676cf3ad36"
+ },
+ {
+  "file": "frames/forever/ruins-of-lordaeron.webp",
+  "width": 764,
+  "height": 514,
+  "bytes": 98498,
+  "sha256": "5c4efd122f68a07ee51eca1223c99418c4cb62f0ec43d0418452a7315ef211cd"
+ },
+ {
+  "file": "frames/forever/scarlet-monastery.webp",
+  "width": 773,
+  "height": 508,
+  "bytes": 101134,
+  "sha256": "fb8a5db2e884a595aed5e6a62245c4c9b9090b1ab9fb04cc89c76d97a090e86e"
+ },
+ {
+  "file": "frames/forever/scholomance.webp",
+  "width": 763,
+  "height": 514,
+  "bytes": 94104,
+  "sha256": "5a468b55f55b525dc6934f31d081d2e46bb88b27dd59c62df039eff2a2bab11d"
+ },
+ {
+  "file": "frames/forever/shadowfang-keep.webp",
+  "width": 773,
+  "height": 516,
+  "bytes": 95802,
+  "sha256": "0814fe9176aac517277249853f6f9265fcc7ef4f6cd122bd87414f26d7d8779b"
+ },
+ {
+  "file": "frames/forever/shapers-terrace.webp",
+  "width": 764,
+  "height": 506,
+  "bytes": 151918,
+  "sha256": "672bf0337eb208cdd52a13e2faec583eba6bd1fa02c5b926357b6c853c4a5882"
+ },
+ {
+  "file": "frames/forever/stratholme.webp",
+  "width": 766,
+  "height": 514,
+  "bytes": 101594,
+  "sha256": "7e22d24cf7e0b2e914ba7a78c31f4e1b279892f7e32b9ef766bcba8cc45a82f3"
+ },
+ {
+  "file": "frames/forever/sunken-temple.webp",
+  "width": 766,
+  "height": 516,
+  "bytes": 110176,
+  "sha256": "634f04713f0e774fe81a6d401be7874696002e6489679591f01f5d8787e2c42c"
+ },
+ {
+  "file": "frames/forever/the-deadmines.webp",
+  "width": 774,
+  "height": 514,
+  "bytes": 94020,
+  "sha256": "02e21f6f97aa3a363f5e1f2f644a218b81f118b922ac91ebec947c99544f00bf"
+ },
+ {
+  "file": "frames/forever/the-drowned-city.webp",
+  "width": 766,
+  "height": 508,
+  "bytes": 105830,
+  "sha256": "5a86dcf85f3ce930727391138ce616a8b50a972559d31f806ccf16004846454e"
+ },
+ {
+  "file": "frames/forever/the-stockade.webp",
+  "width": 770,
+  "height": 506,
+  "bytes": 100906,
+  "sha256": "66787caa5e02d8dd484fe7eaa46b371b1678d960089cb8e466e720f0f7cfc8ab"
+ },
+ {
+  "file": "frames/forever/uldaman.webp",
+  "width": 766,
+  "height": 510,
+  "bytes": 100488,
+  "sha256": "ebf001b4a59c39485d93e64d32201f8adae49311f4462bf0e7c44316017e1581"
+ },
+ {
+  "file": "frames/forever/wailing-caverns.webp",
+  "width": 770,
+  "height": 516,
+  "bytes": 116686,
+  "sha256": "09c29b606f40b8c72fba2486a9346b50c960d54114e504438390bd7ce781362a"
+ },
+ {
+  "file": "frames/forever/zul-farrak.webp",
+  "width": 770,
+  "height": 518,
+  "bytes": 128676,
+  "sha256": "b8c472f6dad2fae44bafa4f736f2c67bac3c2e46a1cf855faa459dd5d7e3c565"
+ },
+ {
+  "file": "frames/icons/auction-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 11890,
+  "sha256": "418540b1f28171571427d6f9061b6f61353e2807d8dae98128cefdcb34c19470"
+ },
+ {
+  "file": "frames/icons/characters-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 13208,
+  "sha256": "815a460fa0df132835f94c071b2ea294733505a57dde929df57ae8f5d3e98c54"
+ },
+ {
+  "file": "frames/icons/forever-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 13674,
+  "sha256": "d8c494334400d3d86045cd2e32453ee6384fe2f84119f7873bf287f41103b901"
+ },
+ {
+  "file": "frames/icons/library-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 12508,
+  "sha256": "1ae771ebd3b6d04b287f47f15cec00c2b7794d23cc6e3c570106fb3a0d615118"
+ },
+ {
+  "file": "frames/icons/talents-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 11534,
+  "sha256": "53f2458eedbbe0bcbc8ada28dd1734c013832f129409438573016d6d821d5829"
+ },
+ {
+  "file": "frames/icons/tier-lists-icon.webp",
+  "width": 256,
+  "height": 256,
+  "bytes": 11156,
+  "sha256": "0a5ab47ee1b8f17431abdf4ead130bd07e14bd35630469cf6e23043b7d47e276"
+ },
+ {
+  "file": "frames/raids-square/march-on-queldanas.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 108840,
+  "sha256": "56a656cd805107042748ca2cac61772a13364dfcd0dbe26d8037f093c0119a9b"
+ },
+ {
+  "file": "frames/raids-square/sporefall.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 162524,
+  "sha256": "d26587d5cbd34ac9a670f4b19e482503b52411487977f052c452b077c7f2fa97"
+ },
+ {
+  "file": "frames/raids-square/the-dreamrift.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 159760,
+  "sha256": "935c14542bb6ad0069af26e50ae471b65632206ff11555323bd00cb9e8a9f567"
+ },
+ {
+  "file": "frames/raids-square/the-voidspire.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 107674,
+  "sha256": "372cfdf11002b7444d3aa926f17e0af2c615fd96471deba18b8b13c520cbb8fe"
+ },
+ {
+  "file": "frames/raids-square/venomous-abyss.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 107544,
+  "sha256": "ffd7dd47ec9526e2ea9299f1271af810a70933d777ef09d303799f62852988c8"
+ },
+ {
+  "file": "frames/raids/kithix-organic.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 77800,
+  "sha256": "66778f288909b2a403c62af6b336f58889f06d8d0c4ad6174d1e458c8019cddc"
+ },
+ {
+  "file": "frames/raids/march-on-queldanas.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 106572,
+  "sha256": "a91211e2e07c863f169b1200b4dc4781c33d564df6bf6a9773e0ed927e987b04"
+ },
+ {
+  "file": "frames/raids/sporefall.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 126068,
+  "sha256": "a46b507f4b8228c8ece9f82257b69bbd6c719200a85ac8ec0dcba23df376e798"
+ },
+ {
+  "file": "frames/raids/the-dreamrift.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 133984,
+  "sha256": "396f7cfa737940b10a8e84e8d317039820bd731abf75db9ad2320b3de3e07c3d"
+ },
+ {
+  "file": "frames/raids/the-unbinding-of-kithix.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 56608,
+  "sha256": "bae77a1c1d902d20cd45cd2a373ac07fc78a9c731c7001245b83f53fd3df3002"
+ },
+ {
+  "file": "frames/raids/the-voidspire.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 89404,
+  "sha256": "07ffd0c0bd01cacb8582678712b88bf5713a3ea8e6980af625b0da4656c58dd0"
+ },
+ {
+  "file": "frames/raids/venomous-abyss.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 87526,
+  "sha256": "c9dc7826087f2daa55b826b53d9b94df7acae23ce0b58eeb83bc91eb368847e5"
+ },
+ {
+  "file": "home/button.webp",
+  "width": 768,
+  "height": 115,
+  "bytes": 7970,
+  "sha256": "72318d48493a26d0789721e16cb3d198e085bb156903c675764a94ea0258a553"
+ },
+ {
+  "file": "home/panel.webp",
+  "width": 768,
+  "height": 954,
+  "bytes": 38520,
+  "sha256": "054424649e130fd47db62a12006da3806e5fb298385bb17d0df469b0b38745e9"
+ },
+ {
+  "file": "medallions/dungeons/altar-of-fangs.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8328,
+  "sha256": "1ef2eab7cbea87d86d8d55b6ed06317362ba42dcc8babe4c5f5399c7e7fce7d7"
+ },
+ {
+  "file": "medallions/dungeons/den-of-nalorakk.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 7646,
+  "sha256": "6e8a79028b97c4c908a7acaf4897f1eef6622e5ec4d0eb642b24072db7e922fa"
+ },
+ {
+  "file": "medallions/dungeons/kings-rest.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8520,
+  "sha256": "f5c4f2e2fb88f83cee0e442b8e62fbaca60122a88070caa42bf69a09badd02c5"
+ },
+ {
+  "file": "medallions/dungeons/murder-row.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8416,
+  "sha256": "850849e700a62e0efac90ff0a04bed45b4b42818508a5b1e85290048a02dfc6c"
+ },
+ {
+  "file": "medallions/dungeons/ruby-life-pools.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8282,
+  "sha256": "e0db25b4c6f8d3e4ecabdd3970e9ea60e3d9a0005340329686f948946fd4df9e"
+ },
+ {
+  "file": "medallions/dungeons/temple-of-sethraliss.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8270,
+  "sha256": "cfc569352c6986f4a108181287f03d6bfe4103fa9b1f60aae1967630b99a1f77"
+ },
+ {
+  "file": "medallions/dungeons/the-blinding-vale.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 8598,
+  "sha256": "571b6eafc65cf8383981bdc795a6533c22e9eb82fb02a01170f31780c65dc209"
+ },
+ {
+  "file": "medallions/dungeons/voidscar-arena.webp",
+  "width": 144,
+  "height": 144,
+  "bytes": 6850,
+  "sha256": "5a37842d6940e920c84a3694465623c8fb413b983cc99b622d5df62b602e1f51"
+ },
+ {
+  "file": "medallions/forever/alcaz-prison.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9138,
+  "sha256": "8492e16f8422ca4015da837081d329001509df1dea74febff64be88df832fe09"
+ },
+ {
+  "file": "medallions/forever/blackfathom-deeps.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9558,
+  "sha256": "55f0c413ac272b8d07907a0dbc360c1a1f3c5ba0d94d91c0db6699fe7c96fafc"
+ },
+ {
+  "file": "medallions/forever/blackmaw-hold.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9026,
+  "sha256": "f0959850bf67ed040af5e8ff2bcbc99caf3bcb95bc97bcfe45919576baf494ed"
+ },
+ {
+  "file": "medallions/forever/blackrock-depths.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 8986,
+  "sha256": "fe4f6373a5d77b01ac3cadb3a5a783bd7883fef65331d33c7bc0806ab18cc981"
+ },
+ {
+  "file": "medallions/forever/blackrock-spire.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 10150,
+  "sha256": "b3edbb4c64f22c9fb18be0a50ac1fbb560d21d5d42289db352847bb3b3ce736f"
+ },
+ {
+  "file": "medallions/forever/city-of-dalaran.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9736,
+  "sha256": "245a6431bb015963aa36150423db0dfcf0fa2c967d3f4cc394d1ab318f3d2dd5"
+ },
+ {
+  "file": "medallions/forever/dire-maul.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11656,
+  "sha256": "20a3bd09f5c1b0a8f86a56ee1b5a548af5c6441202e0714b5e2b4b47f38c76f3"
+ },
+ {
+  "file": "medallions/forever/excavation-site.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 8726,
+  "sha256": "6fc38f15653f813d4433476e9d11c03f9ea62199375d248d540775333d91dcab"
+ },
+ {
+  "file": "medallions/forever/gnomeregan.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 12482,
+  "sha256": "0b87b1bdf1bdc9013ece72d3e6b47edc4d499ef47808dc1744ea6ff17385a752"
+ },
+ {
+  "file": "medallions/forever/hall-of-thanes.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9376,
+  "sha256": "f13a04d6a28ed4d9f3754061ec8a64a7aac8db6b6f578daccc71026d4606e34f"
+ },
+ {
+  "file": "medallions/forever/kroldok-stronghold.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9642,
+  "sha256": "5d624f0d89a8ef937ae01304e200b8182e1cd5c8db56c1518b42d9d6a946890c"
+ },
+ {
+  "file": "medallions/forever/maraudon.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 12150,
+  "sha256": "bee06006a3fc0d16e915b415b64174c41547974bfd64bdbc624f6a6a9206f8c1"
+ },
+ {
+  "file": "medallions/forever/ragefire-chasm.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 8794,
+  "sha256": "a7bdf1782528a3ae6a02046f836bba591934338ba497d29bd1896af96cde697d"
+ },
+ {
+  "file": "medallions/forever/razorfen-downs.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11872,
+  "sha256": "43ad079683a0c2d210ac2f7ae15fc137b505f7df4bf6be527a496943f49d40b9"
+ },
+ {
+  "file": "medallions/forever/razorfen-kraul.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11472,
+  "sha256": "416a4c7375db0b304c3f220ee2702c5e71a2455cb04f382783f29dac93abf945"
+ },
+ {
+  "file": "medallions/forever/ruins-of-lordaeron.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 8428,
+  "sha256": "003420ce890c27a0177e58bf6a3f3cdc81a5b8c0ee9242dcf4e284a48dcd4309"
+ },
+ {
+  "file": "medallions/forever/scarlet-monastery.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 12706,
+  "sha256": "ec240dc885ca1337e8d227bbbe993f976e38535d048670f4ce9a9f76ed7cdeea"
+ },
+ {
+  "file": "medallions/forever/scholomance.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11808,
+  "sha256": "d4691028a44720d419fe75b1df0397d497aca5404f3867e510ae722557936b2c"
+ },
+ {
+  "file": "medallions/forever/shadowfang-keep.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11006,
+  "sha256": "d3e8fb1efe49854b9445e5d055f7f79bfa1a5fe1f44f9b1492e059604ffce225"
+ },
+ {
+  "file": "medallions/forever/shapers-terrace.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9954,
+  "sha256": "e7f4d7dabd1718872be1fcf39cfbaca501c3ee071911022b172cd10edf943cf1"
+ },
+ {
+  "file": "medallions/forever/stratholme.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 10744,
+  "sha256": "32b98f44b99c0ce0317abade3150d000c637eeb4aecfd1b9665df5ddd4406c35"
+ },
+ {
+  "file": "medallions/forever/sunken-temple.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9586,
+  "sha256": "52ce1c4dd390a53b19535727c6c13345876560b6d7a94ccd7b78ec6519b32731"
+ },
+ {
+  "file": "medallions/forever/the-deadmines.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9162,
+  "sha256": "a932bb9fcfcc7f921c1e1a7897181c497b5f49e4f97d9e1c5ccaed7a03883a37"
+ },
+ {
+  "file": "medallions/forever/the-drowned-city.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 10436,
+  "sha256": "e722ce1fc878520c4c357a5255cc711ecadaa266b7872b482efbaf96ae77112b"
+ },
+ {
+  "file": "medallions/forever/the-stockade.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 12716,
+  "sha256": "23e3eb51fa332250f2089a69dcf419a1c955549435fad9f9b264690fdfcf1e42"
+ },
+ {
+  "file": "medallions/forever/uldaman.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11096,
+  "sha256": "d8d606831866643cf911fc74f749dde8b8f82e6370aee45d72a2085f3efa40d8"
+ },
+ {
+  "file": "medallions/forever/wailing-caverns.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 9872,
+  "sha256": "e328673a50ad96000c93d16c49127b76466a45cc56d8f7591958757c6cb948a7"
+ },
+ {
+  "file": "medallions/forever/zul-farrak.webp",
+  "width": 128,
+  "height": 128,
+  "bytes": 11742,
+  "sha256": "02dc951d20204ed130659fe6a405ad4f987e33308fcff9c3a57830675a9a37e1"
+ },
+ {
+  "file": "ornaments/dungeons/altar-of-fangs.webp",
+  "width": 384,
+  "height": 511,
+  "bytes": 21534,
+  "sha256": "f857e56b8d7433d8461a0bfd49460b0e2ee43d1833d4282857f73d57c0c182c7"
+ },
+ {
+  "file": "ornaments/dungeons/den-of-nalorakk.webp",
+  "width": 384,
+  "height": 504,
+  "bytes": 31218,
+  "sha256": "afec9e93dfca0208cb038a662d52318e0b14247c5c6e650c83161dfae427cecb"
+ },
+ {
+  "file": "ornaments/dungeons/kings-rest.webp",
+  "width": 384,
+  "height": 500,
+  "bytes": 24160,
+  "sha256": "136eaf0e3837ac2acab3fb8f1d6e345b34a30d3916376b1dd7becc6bb0b50738"
+ },
+ {
+  "file": "ornaments/dungeons/murder-row.webp",
+  "width": 384,
+  "height": 537,
+  "bytes": 28480,
+  "sha256": "3bcee79bafc6fc79f4c5f47010a5d868f645ca3b5ba84df8d7145730b0896e99"
+ },
+ {
+  "file": "ornaments/dungeons/ruby-life-pools.webp",
+  "width": 384,
+  "height": 522,
+  "bytes": 29626,
+  "sha256": "d2ad7380f6808801bd9bd791a4557b6e99a741f59801f46f05540a3c31c6a097"
+ },
+ {
+  "file": "ornaments/dungeons/temple-of-sethraliss.webp",
+  "width": 384,
+  "height": 548,
+  "bytes": 22464,
+  "sha256": "ec9c09cfd544f2b7435beeebae3724a6decab533fd1f895f95497bb2151c6a96"
+ },
+ {
+  "file": "ornaments/dungeons/the-blinding-vale.webp",
+  "width": 384,
+  "height": 501,
+  "bytes": 25526,
+  "sha256": "9038297a7501b5dd0305585ea0fb86cbd4c8874f7578d64f310901cec522cd00"
+ },
+ {
+  "file": "ornaments/dungeons/voidscar-arena.webp",
+  "width": 384,
+  "height": 502,
+  "bytes": 19048,
+  "sha256": "4923f9afa2084dc60f9428e72d06b11738d483a5656a194f889df67d83fc6320"
+ },
+ {
+  "file": "ornaments/forever/forever-pine.webp",
+  "width": 384,
+  "height": 695,
+  "bytes": 34854,
+  "sha256": "ac27e946a5c77ffefd15fe73efb73307b76a312138f82b52d5dc4add9811420a"
+ },
+ {
+  "file": "ornaments/raids/dream-shoot.webp",
+  "width": 384,
+  "height": 382,
+  "bytes": 33972,
+  "sha256": "1c67f1292ee3dbd022ad79dace23d61b9eb6334d3aca150ebb16312063fbb39d"
+ },
+ {
+  "file": "ornaments/raids/jade-vine.webp",
+  "width": 384,
+  "height": 375,
+  "bytes": 28070,
+  "sha256": "14cdadc3b2720bdadd7ad884bfed0ed503288916664f5b541e47cd097ac303ba"
+ },
+ {
+  "file": "ornaments/raids/kithix-organic-roots.webp",
+  "width": 384,
+  "height": 547,
+  "bytes": 34658,
+  "sha256": "26aecb51175a6de2266fb61002221a3b23d65190ffc3ebf27a466a9503a7fbec"
+ },
+ {
+  "file": "ornaments/raids/kithix-roots.webp",
+  "width": 384,
+  "height": 366,
+  "bytes": 18066,
+  "sha256": "ae514489be8e8bbeeb36fe934ac4f95af9985b703c025d8be25f299cd5daedcb"
+ },
+ {
+  "file": "ornaments/raids/spore-buds.webp",
+  "width": 384,
+  "height": 381,
+  "bytes": 26430,
+  "sha256": "fa8499cfac8c8227b3d08ac2bf7642703f7ce7a79f7033cf45d0a3de53c37bbf"
+ },
+ {
+  "file": "ornaments/raids/spore-shelf.webp",
+  "width": 384,
+  "height": 382,
+  "bytes": 32040,
+  "sha256": "6a95bd4241d1cae046fb0fec19d0632606f123bb200980aa7b3eba6f81bfa71a"
+ },
+ {
+  "file": "ornaments/raids/spore-tall.webp",
+  "width": 384,
+  "height": 372,
+  "bytes": 37174,
+  "sha256": "4b6fdcb4a8eb07830daacaa43d0ca8cdd978f26d2fb6d27c0e0d79dd227aa304"
+ },
+ {
+  "file": "ornaments/raids/sun-feather.webp",
+  "width": 384,
+  "height": 410,
+  "bytes": 28802,
+  "sha256": "fa39d42fb0f0e8b8bf5e30a99db1dd09f43b810c80b398a7a97c95847de33de8"
+ },
+ {
+  "file": "ornaments/raids/void-crystals.webp",
+  "width": 384,
+  "height": 387,
+  "bytes": 26182,
+  "sha256": "f667e11aef3ecf7e68fd681c4d20e8ec87f8f67b09a4fc20a90221f2fecb8997"
+ },
+ {
+  "file": "panels/dungeons/altar-of-fangs.webp",
+  "width": 768,
+  "height": 967,
+  "bytes": 72204,
+  "sha256": "0af3943a0e178af2fbd6f50f57c7da745fce090c1ee302e9cef5305e559b9a0f"
+ },
+ {
+  "file": "panels/dungeons/den-of-nalorakk.webp",
+  "width": 768,
+  "height": 964,
+  "bytes": 64244,
+  "sha256": "305f79f0cf8c038ef640990f4e94aaf57a3552520449c16af75c4cf433de105b"
+ },
+ {
+  "file": "panels/dungeons/kings-rest.webp",
+  "width": 768,
+  "height": 942,
+  "bytes": 46416,
+  "sha256": "8cb82815e2f8e283ae54b016605b60f7cc07db4a41a31ab107b03c1e213332c5"
+ },
+ {
+  "file": "panels/dungeons/murder-row.webp",
+  "width": 768,
+  "height": 958,
+  "bytes": 68956,
+  "sha256": "191f816ea7431d15bd565355fe08be19a47f6195732b35c99e5a7911f24683ec"
+ },
+ {
+  "file": "panels/dungeons/ruby-life-pools.webp",
+  "width": 768,
+  "height": 959,
+  "bytes": 92906,
+  "sha256": "18ab01afdf52e1650b415e22f7d261da45a5fd7ae7280fe10d3c6c08c7fd67c7"
+ },
+ {
+  "file": "panels/dungeons/temple-of-sethraliss.webp",
+  "width": 768,
+  "height": 962,
+  "bytes": 45020,
+  "sha256": "3f422a09d8945c8ff687099356c23a60a9f45ba9d584283e6f4a7453aecee754"
+ },
+ {
+  "file": "panels/dungeons/the-blinding-vale.webp",
+  "width": 768,
+  "height": 954,
+  "bytes": 97580,
+  "sha256": "a38b0be9eec0fd7d0ec867159e47c1bd8d7f3e36db4495f50274a91b27a120dd"
+ },
+ {
+  "file": "panels/dungeons/voidscar-arena.webp",
+  "width": 768,
+  "height": 954,
+  "bytes": 79084,
+  "sha256": "8738b668ad8856ab0b32f563d3c4e1a213e42676ed87a7d5a73572f81583f2bb"
+ },
+ {
+  "file": "panels/raids/kithix-organic.webp",
+  "width": 768,
+  "height": 967,
+  "bytes": 69228,
+  "sha256": "36c80f1b3db444b8f2155c24a80302698fddfa674cd741c804a54b56cfbbdeb0"
+ },
+ {
+  "file": "panels/raids/march-on-queldanas.webp",
+  "width": 768,
+  "height": 939,
+  "bytes": 58826,
+  "sha256": "e5bb415dcff498cb3693d55e6744c2da85273fd3f80fdabc7a9e7bccd705001f"
+ },
+ {
+  "file": "panels/raids/sporefall.webp",
+  "width": 768,
+  "height": 947,
+  "bytes": 98036,
+  "sha256": "5a2dc8e31a5131170903745b4d4ed41aaadcd65a2f73143aeab65622d5dd1656"
+ },
+ {
+  "file": "panels/raids/the-dreamrift.webp",
+  "width": 768,
+  "height": 945,
+  "bytes": 97748,
+  "sha256": "8c0772a03133108c25931dcce56d01ca4761daaca938c991bc945b2a292af62a"
+ },
+ {
+  "file": "panels/raids/the-unbinding-of-kithix.webp",
+  "width": 768,
+  "height": 934,
+  "bytes": 63708,
+  "sha256": "942b3e109bcb63e43fdd6f76f279e1b918e97525e0a4996bd8c480ba698db55d"
+ },
+ {
+  "file": "panels/raids/the-voidspire.webp",
+  "width": 768,
+  "height": 942,
+  "bytes": 48454,
+  "sha256": "65486a6bc69f39ffc4b93dd4721c8d51ebb186c5b8f345998a5252cad5ebcfff"
+ },
+ {
+  "file": "panels/raids/venomous-abyss.webp",
+  "width": 768,
+  "height": 959,
+  "bytes": 62406,
+  "sha256": "7d3176de10605b7e15f058b52fa59f4dedd280714bf215499acfd390fec1d1c3"
+ },
+ {
+  "file": "panels/sections/auction.webp",
+  "width": 768,
+  "height": 955,
+  "bytes": 46974,
+  "sha256": "b0582b5b382a7f95f980eaf289affd884ed47b813f35b87c1029aad27b6324c9"
+ },
+ {
+  "file": "panels/sections/characters.webp",
+  "width": 768,
+  "height": 967,
+  "bytes": 51712,
+  "sha256": "a1a6e8782a38c157c29ac643e80a8183ab203b386325201718f4546e91bafd21"
+ },
+ {
+  "file": "panels/sections/forever.webp",
+  "width": 768,
+  "height": 960,
+  "bytes": 49862,
+  "sha256": "d03043633b16398521513fa2584c00a37fb56cd9493510151db3db135b8db382"
+ },
+ {
+  "file": "panels/sections/library.webp",
+  "width": 768,
+  "height": 960,
+  "bytes": 48126,
+  "sha256": "3a1ba01458963f354834af140f83635a412e4cc4dd6ed174847683d5823583fa"
+ },
+ {
+  "file": "panels/sections/talents.webp",
+  "width": 768,
+  "height": 958,
+  "bytes": 47260,
+  "sha256": "aad83e197631071eb2121f5ad2f8934b3002c74392182fb396af769cac540499"
+ },
+ {
+  "file": "panels/sections/tier-lists.webp",
+  "width": 768,
+  "height": 966,
+  "bytes": 59812,
+  "sha256": "e8c70fe987f4d9ed640985d87bb6a454513698b377bc38bc7a99e46515617748"
+ },
+ {
+  "file": "planner/card.webp",
+  "width": 768,
+  "height": 307,
+  "bytes": 52752,
+  "sha256": "2f164f8c6a588160b7831acd00829cfd97eb63863deee6f35b72b13f3867c900"
+ },
+ {
+  "file": "planner/icons/arena.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12576,
+  "sha256": "58cbe3d9bd4dd28931e9a343f4c752087cec5d95561ea5d9f00e9f05a404a159"
+ },
+ {
+  "file": "planner/icons/art.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 9998,
+  "sha256": "42a4e154d209395864fea79086db3707b89e2388c74863fdfdb8f14038b9d655"
+ },
+ {
+  "file": "planner/icons/command.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 11492,
+  "sha256": "56dbbe28e337aa2b067a8e3166073d3c34e4e1d86900c74bcfd33549f7a8ad7b"
+ },
+ {
+  "file": "planner/icons/grid.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14968,
+  "sha256": "bf98baf462f8a915d225ba9b5e97ab284d75eeff3b2f556bdc5c62fed1c14415"
+ },
+ {
+  "file": "planner/icons/map.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14078,
+  "sha256": "6bd9b505985f38f827ff2e96c4d070d8c4c30faa1ca72a3815ee0664ddb62f8d"
+ },
+ {
+  "file": "planner/icons/sketch.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 14272,
+  "sha256": "7d2caac958788083876996e81081f1d8b60fef5ca6930dd6466563d2febac38f"
+ },
+ {
+  "file": "planner/icons/zoom.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 11528,
+  "sha256": "2800ed726835dd9037315f0610239353e9986712ff5ad6e71c0ff56d948aec9f"
+ },
+ {
+  "file": "planner/medallion.webp",
+  "width": 192,
+  "height": 192,
+  "bytes": 12802,
+  "sha256": "a2d408a5ebf2b15ad7df508e637f151c8fb690badc551149fca06c41c72ab00c"
+ },
+ {
+  "file": "planner/panel.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 95088,
+  "sha256": "c5bbafc6c0b180e0d96337618995a525e75fc26fe3713e92e19c7c038316f499"
+ },
+ {
+  "file": "planner/plaque.webp",
+  "width": 768,
+  "height": 207,
+  "bytes": 33992,
+  "sha256": "ad6215bd131e2d8326bab2dd3fa8a5352ed14be753d174a27c6d1804b7ee49c0"
+ },
+ {
+  "file": "scenes/forever/alcaz-prison-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 66890,
+  "sha256": "c70f9641bb93b526fc28466cfc8a769ac92a3db3589b7bfc38534f9e6cb4bb36"
+ },
+ {
+  "file": "scenes/forever/barrow-deeps-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 61416,
+  "sha256": "bc80b28c45d36b4a14bf58469997739f6863ac2fedd1cb347a8b2ebe58fbb354"
+ },
+ {
+  "file": "scenes/forever/blackfathom-deeps-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 55116,
+  "sha256": "f25a602818a3597396b6cea889643d06dcf1f9f46a38873e29db4c6000f41ed5"
+ },
+ {
+  "file": "scenes/forever/blackmaw-hold-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 158094,
+  "sha256": "ca71a8ad5904fe093f61fbafb3f6b82761b7aab765358db5b6e04580fe7f44fd"
+ },
+ {
+  "file": "scenes/forever/blackrock-depths-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 81014,
+  "sha256": "e801a2886481a29fee4db4f853a3ba6b664acbd4f6174159ec419861d8478d35"
+ },
+ {
+  "file": "scenes/forever/blackrock-spire-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 51866,
+  "sha256": "91dab0a8a3c6fbdec1e286a5baa8a5baa434c6b5ca9b1bd618bbdb98a228d7a5"
+ },
+ {
+  "file": "scenes/forever/city-of-dalaran-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 80820,
+  "sha256": "2d539ae160e5d5784982db913b47bfd4770cf460befef0150041060a2d52f5cf"
+ },
+ {
+  "file": "scenes/forever/dire-maul-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 108404,
+  "sha256": "6aaad37796e2caeba6b93d7ded2dd84bb1690d09eae0e3ea4965c45440c41b63"
+ },
+ {
+  "file": "scenes/forever/dwarven-gate.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 126038,
+  "sha256": "86476c79a2afa8ebdd0cda43513526edd362509950cda50784f394a78c9e45af"
+ },
+ {
+  "file": "scenes/forever/excavation-site-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 120460,
+  "sha256": "dc15fc2b055aa92761bf90003eccad8bee2c258b3a9d386384fa04387d9cfd72"
+ },
+ {
+  "file": "scenes/forever/gnomeregan-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 74984,
+  "sha256": "745116fd989d2087c115fabfeed9a0f316e0cd9e8e8e6fb871fa29135b808aa3"
+ },
+ {
+  "file": "scenes/forever/hall-of-thanes-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 76212,
+  "sha256": "18e9651b76f84d05c0c45b3f0e82102e95f414c2dd718d48345ee392ed0a5ea4"
+ },
+ {
+  "file": "scenes/forever/hyjal-summit-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 89388,
+  "sha256": "23e48f920c90e48db9093f38fc73612a88f9e95de088338b0328dc6a3686e9e0"
+ },
+ {
+  "file": "scenes/forever/kroldok-stronghold-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 107190,
+  "sha256": "43ff4db6593c674c92e8940c6a2372949761f0ca4a48a49edf80925b100682cf"
+ },
+ {
+  "file": "scenes/forever/maraudon-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 67594,
+  "sha256": "14cd0c4b2725f8b7ce20c987dd0ed87a30cda7faf07b1ae4ad1820bebc76ab55"
+ },
+ {
+  "file": "scenes/forever/onyxias-lair-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 60442,
+  "sha256": "97ef72737a51b002961ed8a93f1a4f1d0b14f5677e701450e12addc52e55e8d0"
+ },
+ {
+  "file": "scenes/forever/ragefire-chasm-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 61462,
+  "sha256": "7bc4c03fa934c65a11dbd15faef3b18a41174717243da63d1e4a33907442e3aa"
+ },
+ {
+  "file": "scenes/forever/razorfen-downs-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 62624,
+  "sha256": "ff12d394fe53866d623edee16c9cec0ecc86c68516814e9721993157179e1429"
+ },
+ {
+  "file": "scenes/forever/razorfen-kraul-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 74058,
+  "sha256": "55740402b803466229c53c3393ea38bb8c55f6295946dc37744e48bb4e4babeb"
+ },
+ {
+  "file": "scenes/forever/ruins-of-lordaeron-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 82820,
+  "sha256": "13a4e55395f644238c4f53f57af5816d5bd083c952c999f76e79c1c9e929127a"
+ },
+ {
+  "file": "scenes/forever/scarlet-monastery-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 84810,
+  "sha256": "c7b2a0135401c06688b2ca17c45c462784a558f4d445c375de0dddd16c66fb8f"
+ },
+ {
+  "file": "scenes/forever/scholomance-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 58800,
+  "sha256": "2d0edf5c837ae04d3686bfaaa63bbb50f48c22222a017e7dac07b7bd73746a6c"
+ },
+ {
+  "file": "scenes/forever/shadowfang-keep-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 60502,
+  "sha256": "b8cf3688d43b2c8b044583f5520dca885c69acee7e9ec552269be1fc1a1113e1"
+ },
+ {
+  "file": "scenes/forever/shapers-terrace-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 93278,
+  "sha256": "8d87024cb04ed72ea154416af5bce1f6d52e06aa410826f3d889117086052913"
+ },
+ {
+  "file": "scenes/forever/stratholme-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 71624,
+  "sha256": "ab1854fa34d66c4b4c30d5c21d2335d7d3252ca5d5d3e8b275c9de50f51a9ab0"
+ },
+ {
+  "file": "scenes/forever/sunken-temple-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 61156,
+  "sha256": "33b3f337fe52944aed765929df7a69329347a20a810c13dc271965ea70c9ea5a"
+ },
+ {
+  "file": "scenes/forever/the-deadmines-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 73990,
+  "sha256": "223ba758aae45bec43ce503845793d329f74bb9b64fce525a88ad31935427805"
+ },
+ {
+  "file": "scenes/forever/the-drowned-city-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 99502,
+  "sha256": "a1d29d93e4a2ef8054dfe3ae192384fde5bad3e129ee45aa7fe62c94736cd748"
+ },
+ {
+  "file": "scenes/forever/the-stockade-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 79590,
+  "sha256": "f47a1a2d8262718d6e36620a32b24233c6085b669c0a5149b7ffe44637fb36ce"
+ },
+ {
+  "file": "scenes/forever/uldaman-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 75676,
+  "sha256": "8afeb0a03eb20f22a5889f503515c07417eb4d648014a995efda871cbd0c02bb"
+ },
+ {
+  "file": "scenes/forever/wailing-caverns-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 63696,
+  "sha256": "ea599075f28a70e72227d449592264db04dd8c8fe07931f4466258a594833ca0"
+ },
+ {
+  "file": "scenes/forever/zul-farrak-classic.webp",
+  "width": 1024,
+  "height": 496,
+  "bytes": 120348,
+  "sha256": "03ae295b4788dcd6ff8277515c2f6f1db7045af2614082bd3f8e6f6ee97d8ee8"
+ },
+ {
+  "file": "scenes/hubs/gateway.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 164520,
+  "sha256": "f8bf4ff6c9993d0e10dc1b064c7090546fde08c19b6c511e0f9e76e26317d36b"
+ },
+ {
+  "file": "scenes/hubs/hall-orgrimmar-20261106.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 104486,
+  "sha256": "72c2772206bbb7561ec07567d07615ebee9f66b93a01143bab65b32265bd9e3a"
+ },
+ {
+  "file": "scenes/hubs/hall.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 124050,
+  "sha256": "e0c9474f689db07f1bba8f7dbdb5925b76b3c21b4a2be5bf9253e3c37add4164"
+ },
+ {
+  "file": "scenes/hubs/sporefall.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 98034,
+  "sha256": "0956cbe67082d06fcbd498e03766e74532160ad1db99f1a8df4cb942df8523f4"
+ },
+ {
+  "file": "scenes/hubs/vault.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 182306,
+  "sha256": "877508041e9c28c45edb9fbcaf4c80b68aabc395981df89a8397a9a38f967e32"
+ },
+ {
+  "file": "scenes/hubs/venomous-abyss.webp",
+  "width": 960,
+  "height": 640,
+  "bytes": 102190,
+  "sha256": "8cbc9b464b0bec278b78f44d23034593fea440e2f94d79e2708ec44d2e3605e3"
+ },
+ {
+  "file": "scenes/raids/sporefall.webp",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 356284,
+  "sha256": "ff35707ad41c8063d7f697f20e9e0f36b3fdf5e8fb28ff281610595b826fdb2e"
+ },
+ {
+  "file": "scenes/raids/voidspire-page.webp",
+  "width": 3548,
+  "height": 7096,
+  "bytes": 1355528,
+  "sha256": "fadab171d6a804906e1b77cc034dc018034749c3a9e99c6475aebc1a1bae429f"
+ },
+ {
+  "file": "timers/altar-of-fangs.webp",
+  "width": 158,
+  "height": 240,
+  "bytes": 18074,
+  "sha256": "a7f21b474e0b77fd46106889dba46a006321466e35faef18874f8dda87f2d6af"
+ },
+ {
+  "file": "timers/den-of-nalorakk.webp",
+  "width": 207,
+  "height": 240,
+  "bytes": 22372,
+  "sha256": "1b03117f8a0f3bb06c2e20b83c80334913b0409c42fc9e353acfd388ebb9d9d8"
+ },
+ {
+  "file": "timers/kings-rest.webp",
+  "width": 153,
+  "height": 240,
+  "bytes": 18486,
+  "sha256": "4fac58e55b4b7680b9363be0ec815b5ad981008c14b416c00dd5d022efc76992"
+ },
+ {
+  "file": "timers/murder-row.webp",
+  "width": 139,
+  "height": 240,
+  "bytes": 17300,
+  "sha256": "9dca15ef28430e6d4395737c63a66e79a496b9a5cc87b6376b1f9c31cde0641a"
+ },
+ {
+  "file": "timers/ruby-life-pools.webp",
+  "width": 229,
+  "height": 240,
+  "bytes": 24198,
+  "sha256": "b57305a9befcd1e12d28cec822b71f894505d3d395aabe7dc5b0c5699c545e25"
+ },
+ {
+  "file": "timers/temple-of-sethraliss.webp",
+  "width": 151,
+  "height": 240,
+  "bytes": 18292,
+  "sha256": "ac8391e27f0175817e909dbd2213ec85f7228ece5c593de16b1d17409cd7e305"
+ },
+ {
+  "file": "timers/the-blinding-vale.webp",
+  "width": 140,
+  "height": 240,
+  "bytes": 17254,
+  "sha256": "7f22b23879df38627c185acd1d699f338b1f54704a51b4767f8ed457330640ac"
+ },
+ {
+  "file": "timers/voidscar-arena.webp",
+  "width": 155,
+  "height": 240,
+  "bytes": 16408,
+  "sha256": "0eb545e5edfe366a6d7d28e78bd41e2dff58b2c09121b63e0b512e917f96e02c"
+ }
+]
