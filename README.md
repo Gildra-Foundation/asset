@@ -1,6 +1,6 @@
 # WowArcana artwork
 
-Frames, panels, buttons, ornaments and scenes made for [wowarcana.com](https://wowarcana.com). React components that wear them: [Gildra-Foundation/components](https://github.com/Gildra-Foundation/components).
+Frames, panels, buttons, ornaments and scenes made for [wowarcana.com](https://wowarcana.com). React components that wear them: [components.wowarcana.com](https://components.wowarcana.com).
 
 ![Frames](preview.webp)
 
@@ -33,13 +33,24 @@ Frames, panels, buttons, ornaments and scenes made for [wowarcana.com](https://w
 | [`planner`](planner) | 4 | Voidspire set of the raid planner |
 | [`planner/icons`](planner/icons) | 7 | Icons of the raid planner |
 | [`home`](home) | 2 | Panel and button of the home page |
-| [`scenes/hubs`](scenes/hubs) | 6 | Backgrounds of the Mythic+, raid and auction pages |
+| [`scenes/hubs`](scenes/hubs) | 7 | Backgrounds of the Mythic+, raid and auction pages |
 | [`scenes/raids`](scenes/raids) | 2 | Backgrounds of the raid pages |
 | [`scenes/forever`](scenes/forever) | 32 | Scenes of the Forever dungeons and raids |
 | [`book`](book) | 11 | Materials of the character book, full size |
+| [`crests/specializations`](crests/specializations) | 40 | Emblems of the 40 specializations |
+| [`scenes/raid-hub`](scenes/raid-hub) | 1 | Lower background of the raid list |
 | [`brand`](brand) | 6 | Logo, seal and helmet of WowArcana |
+| [`brand/lockups`](brand/lockups) | 5 | Logo with the name, on clear and dark ground; the mark at 1024 px |
+| [`brand/icons`](brand/icons) | 3 | Browser tab and phone icons |
+| [`brand/cards`](brand/cards) | 1 | Link card, 1200 × 630 |
 
-`manifest.json` lists the size and SHA-256 of every file.
+`manifest.json` lists the size and SHA-256 of every file. `frames.json` holds the measures of the frames and panels:
+
+- `picture`: a whole painting. `window` is its opening in per cent (top, right, bottom, left), `clip` the outline of the opening.
+- `rail`: a frame cut into nine parts. `bands` is the thickness of its sides in pixels of the file.
+- `plate`: a panel cut into nine parts. `slice` is where the corners end, `rail` the thickness between them, `carved` a pattern to repeat.
+
+`AtlasPictureFrame`, `AtlasFrameRail` and `AtlasPlate` of the component library take these numbers. All files with live examples: [components.wowarcana.com/artwork](https://components.wowarcana.com/artwork/).
 
 ## Use
 

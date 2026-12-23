@@ -77,6 +77,13 @@
   "sha256": "34e5d527c106302a4ed5aaa8affc407f469318470f50f8c37b1e5f161380ce44"
  },
  {
+  "file": "brand/cards/og-card.png",
+  "width": 1200,
+  "height": 630,
+  "bytes": 313147,
+  "sha256": "632091053be90b89cd96437340f6f64a2efd48cedba21ae0255c53f3b9738469"
+ },
+ {
   "file": "brand/gildra-rune-strip.svg",
   "width": 28,
   "height": 196,
@@ -103,6 +110,62 @@
   "height": 512,
   "bytes": 256888,
   "sha256": "370c0db5f841004b6c96bdaee93410a2f2bcf51986b974c3bba2d52438d0b565"
+ },
+ {
+  "file": "brand/icons/apple-icon.png",
+  "width": 180,
+  "height": 180,
+  "bytes": 14590,
+  "sha256": "6dd27bdb18a0b380927ddf2c69f275ba20f3771318a14b665a4a8241000d199a"
+ },
+ {
+  "file": "brand/icons/favicon.ico",
+  "width": 48,
+  "height": 48,
+  "bytes": 7723,
+  "sha256": "4a866f270f4a37b3861847691eff490483470d1bb95f6f69a0ad0d0c3f6d01ff"
+ },
+ {
+  "file": "brand/icons/icon.png",
+  "width": 512,
+  "height": 512,
+  "bytes": 50827,
+  "sha256": "43d9342eb9d30e6369435be498fc856b1010284b32350b0498edd40d740ccf6d"
+ },
+ {
+  "file": "brand/lockups/wowarcana-lockup-horizontal-on-dark.png",
+  "width": 1666,
+  "height": 384,
+  "bytes": 52779,
+  "sha256": "950c5661e23887f2d99998952cb6dcd1412f86c59dabfae9cf7d7fbd467d1a2f"
+ },
+ {
+  "file": "brand/lockups/wowarcana-lockup-horizontal.png",
+  "width": 1538,
+  "height": 256,
+  "bytes": 57514,
+  "sha256": "fdc6701607a29cad167d6c94dcfcda5a02f8c9e12df30cedbf437deadc693a07"
+ },
+ {
+  "file": "brand/lockups/wowarcana-mark-1024.png",
+  "width": 1054,
+  "height": 1024,
+  "bytes": 118464,
+  "sha256": "8179e33dc22f941d5489a723925f584f4dd206f2a1d2e1d560db67551dd560eb"
+ },
+ {
+  "file": "brand/lockups/wowarcana-mark-on-dark.png",
+  "width": 1565,
+  "height": 1536,
+  "bytes": 148089,
+  "sha256": "430a61137b89b0b78ef87de73fe408383f78be429497379c4e06afe0154c6a7f"
+ },
+ {
+  "file": "brand/lockups/wowarcana-wordmark.png",
+  "width": 1195,
+  "height": 160,
+  "bytes": 28078,
+  "sha256": "77aab66a253b8f36cd52a76f561ed1173c744fda6b82c4d7c8dfb9d400ac0413"
  },
  {
   "file": "brand/wowarcana-logo.png",
@@ -572,6 +635,286 @@
   "height": 192,
   "bytes": 19378,
   "sha256": "c151ae3756b19790fba1326c8273ddccda7dc2a9f175f1d2770a7a7fea58217a"
+ },
+ {
+  "file": "crests/specializations/affliction-warlock.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 344244,
+  "sha256": "a3d12deed898574171660e0990ec873804f5c3bb8185b714b31442935c849837"
+ },
+ {
+  "file": "crests/specializations/arcane-mage.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 198480,
+  "sha256": "62816a2adab2791caf632a657c8d7c706e63a6d971b5dfe74a1492bf9154016e"
+ },
+ {
+  "file": "crests/specializations/arms-warrior.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 327936,
+  "sha256": "f3bd2e97935e2733a02cd4b5067ee6d0caf1783a29534a71f3a7e698f6465ced"
+ },
+ {
+  "file": "crests/specializations/assassination-rogue.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 270214,
+  "sha256": "f19ce356c790c1f8fdcc579fdabe57832a029e53c2ea261ffbd4de6f8ba06fd1"
+ },
+ {
+  "file": "crests/specializations/augmentation-evoker.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 428304,
+  "sha256": "e7c92ead2b0e2f454456dfeb08856db24c5b93e071e28858a961eadc9cb80ffd"
+ },
+ {
+  "file": "crests/specializations/balance-druid.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 522600,
+  "sha256": "ad06fc6d820d55de9475ab7952e4232cbdac79db1c4c4505939c972edc505690"
+ },
+ {
+  "file": "crests/specializations/beast-mastery-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 646568,
+  "sha256": "c9b34aedfcf8204a4daad4fa208aad8307eb6d44346fd3e0147e888a2a023f0e"
+ },
+ {
+  "file": "crests/specializations/blood-death-knight.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 207914,
+  "sha256": "967446eca4f33a623a3d8f173de1796eab5c0f38bf2357bd8ec5b72bfb789c5d"
+ },
+ {
+  "file": "crests/specializations/brewmaster-monk.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 479748,
+  "sha256": "7255617ea18a63ac0c82330fb151d358bdf5c8a0b0e02658868ef64f1e8ab339"
+ },
+ {
+  "file": "crests/specializations/demonology-warlock.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 612516,
+  "sha256": "8158cd1e4d4aaef15afd5caa14c47e282eada04239b6e90809faeff930bcfb58"
+ },
+ {
+  "file": "crests/specializations/destruction-warlock.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 489824,
+  "sha256": "2cc7c9099d124417747990245cd10f12b3dcd36063fcb83ea353b9e2a7eb423f"
+ },
+ {
+  "file": "crests/specializations/devastation-evoker.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 526408,
+  "sha256": "34a457a08adf0c4763abab877869b368e29f9cbfa0ff690194566c501d63823c"
+ },
+ {
+  "file": "crests/specializations/devourer-demon-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 440428,
+  "sha256": "9709026e4dc75628d3d22220c4b594cf3bca74f80d7160a84c5dd16bd4a24011"
+ },
+ {
+  "file": "crests/specializations/discipline-priest.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 573964,
+  "sha256": "16045e10f3ea607f52947a9c491f5cf890784586da56c478e3ec2f28434ad89e"
+ },
+ {
+  "file": "crests/specializations/elemental-shaman.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 577726,
+  "sha256": "38b517a8daea4e93e2e631a9003f0759a2d3662591e399b37526928281b88491"
+ },
+ {
+  "file": "crests/specializations/enhancement-shaman.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 511564,
+  "sha256": "65341f1cb8713ca67b5221c481cd27dd655bf2703dc286320ace11df1bf51c94"
+ },
+ {
+  "file": "crests/specializations/feral-druid.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 502778,
+  "sha256": "e393041336940866d1abd33ddfc70e7162a26222803cef1209176001be8e0c88"
+ },
+ {
+  "file": "crests/specializations/fire-mage.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 492040,
+  "sha256": "f263f43af9c9410a6c9023b0c37e6aed17f30252be944a962ffb27d0d0e5d6fb"
+ },
+ {
+  "file": "crests/specializations/frost-death-knight.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 380714,
+  "sha256": "2aa09f31634f833ce4c005791708e770e2a576543e9032f79b4a5f16293bd084"
+ },
+ {
+  "file": "crests/specializations/frost-mage.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 419962,
+  "sha256": "8fc1dcfb51526938c8776ad34f11fd83001f849a3e5fce08b060a76d1c12de3c"
+ },
+ {
+  "file": "crests/specializations/fury-warrior.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 537742,
+  "sha256": "39e3ca690bd153467c38d815a59b08b23123507ac97f06cf5426b5318f74f788"
+ },
+ {
+  "file": "crests/specializations/guardian-druid.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 610092,
+  "sha256": "5e128be2d8532f6e23328dec4173990617f2bb2403cf807b8cd2443994f96621"
+ },
+ {
+  "file": "crests/specializations/havoc-demon-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 385320,
+  "sha256": "c5ca77111240fdc5fd88a4e62f47ab6260f9d3cccc47ef57d2729844e77351ee"
+ },
+ {
+  "file": "crests/specializations/holy-paladin.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 318566,
+  "sha256": "43a2ed34e2dcb1cbe9edbd0499aadc3c7d5fd24cf3431f4d4f58e42519992bb5"
+ },
+ {
+  "file": "crests/specializations/holy-priest.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 565224,
+  "sha256": "b1acf944847295be5237e95a1f93253881496e682776a21f46b7232d996801be"
+ },
+ {
+  "file": "crests/specializations/marksmanship-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 316802,
+  "sha256": "07635f3856eb162f82340106d9eb93a8ba28c0a49381024296417fa652401272"
+ },
+ {
+  "file": "crests/specializations/mistweaver-monk.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 377796,
+  "sha256": "06d57c2a5e3410760e4425faefb8b1c67630d38b0de8a5719fbaa0015be8bceb"
+ },
+ {
+  "file": "crests/specializations/outlaw-rogue.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 419458,
+  "sha256": "42f4fa362e1cd5baa0927f2029927835537f0000a65ba86c812391101e1a5251"
+ },
+ {
+  "file": "crests/specializations/preservation-evoker.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 489212,
+  "sha256": "5a41c644625add0870f614a7ba8a2445aaee29546d8c64323589faba4d19dd7e"
+ },
+ {
+  "file": "crests/specializations/protection-paladin.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 379954,
+  "sha256": "4c8dcacb3813b73ad65a097cba738f6ec0cd5b6f28936780faca1ae34cc04730"
+ },
+ {
+  "file": "crests/specializations/protection-warrior.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 450192,
+  "sha256": "7f003c8add0add31ce2282cc31f24cb8907838b9a78926ad5812ea7a24b2d242"
+ },
+ {
+  "file": "crests/specializations/restoration-druid.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 683402,
+  "sha256": "38a36cff8d9d5408d44b23d641791e77ffe0d78f24601898f2bbfd42373bcb04"
+ },
+ {
+  "file": "crests/specializations/restoration-shaman.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 585922,
+  "sha256": "be70a990f36f93ffc117f9c80a04402c9a370c9cd5371317308cd861899d47fb"
+ },
+ {
+  "file": "crests/specializations/retribution-paladin.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 120804,
+  "sha256": "c78bb49d4dcd5c1ffbccc2a86722a7b4fb57ec951932a3a48760292504979bb8"
+ },
+ {
+  "file": "crests/specializations/shadow-priest.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 445854,
+  "sha256": "a63b0ba582cd3213c0fdfa65614fdc7ec8772b3130739ef1b01e3006ff5fba5e"
+ },
+ {
+  "file": "crests/specializations/subtlety-rogue.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 389412,
+  "sha256": "ecd41646cd26b36e2b5fce3d0c2bd893c4013b43b667f31a418487daa25489b5"
+ },
+ {
+  "file": "crests/specializations/survival-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 344962,
+  "sha256": "81f5dac4688ac9b3807f525fce6a60a4fa10182bef2bf19b9ac4606b5da24ed9"
+ },
+ {
+  "file": "crests/specializations/unholy-death-knight.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 352096,
+  "sha256": "91958ce86b6902006d738005d55cf6dc12a4fe4b4cfd95454d0580a9d0e900de"
+ },
+ {
+  "file": "crests/specializations/vengeance-demon-hunter.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 585532,
+  "sha256": "92b7939196d8a9a87646378c8a9f973f125bd5b4d96d437ae025f530b55e07fe"
+ },
+ {
+  "file": "crests/specializations/windwalker-monk.webp",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 657910,
+  "sha256": "d3a165a317919e175b17cb7c36d738d44fe855b48b254f1f0b44044c3da32fc7"
  },
  {
   "file": "frames/abilities/altar-of-fangs.webp",
@@ -2044,6 +2387,13 @@
   "sha256": "03ae295b4788dcd6ff8277515c2f6f1db7045af2614082bd3f8e6f6ee97d8ee8"
  },
  {
+  "file": "scenes/hubs/continuation.webp",
+  "width": 971,
+  "height": 1619,
+  "bytes": 150108,
+  "sha256": "e9cb97a2feeeebe58f1674e43cf213355609873218886bfe94d3bcd0422f4ea9"
+ },
+ {
   "file": "scenes/hubs/gateway.webp",
   "width": 1672,
   "height": 941,
@@ -2084,6 +2434,13 @@
   "height": 640,
   "bytes": 102190,
   "sha256": "8cbc9b464b0bec278b78f44d23034593fea440e2f94d79e2708ec44d2e3605e3"
+ },
+ {
+  "file": "scenes/raid-hub/continuation.webp",
+  "width": 971,
+  "height": 1619,
+  "bytes": 160970,
+  "sha256": "9a50338f13421d2a0acde9bd3c0c08a3ef2119dda660ed698ceed493293621c0"
  },
  {
   "file": "scenes/raids/sporefall.webp",
